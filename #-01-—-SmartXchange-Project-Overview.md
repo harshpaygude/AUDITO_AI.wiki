@@ -1,4 +1,4 @@
-# 01 — SmartXchange Project Overview
+
 
 ## Overview
 
